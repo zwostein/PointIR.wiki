@@ -1,7 +1,8 @@
 # General configuration
 
-The PointIR daemon is configured via command line parameters.
+Copy the default configuration in `share/PointIR/ExampleConfiguration/etc` to `/etc`
 
+The PointIR daemon itself is configured via command line parameters.
 Simply run `pointird --help` to get a list of options.
 
 
@@ -9,7 +10,7 @@ Simply run `pointird --help` to get a list of options.
 
 PointIR needs a way to enable or disable an IR-pass filter that is attached to the webcam (e.g. a photo negative film).
 
-Two simple shell scripts that can be found in /etc/PointIR/ are used to switch the filter before and after calibration.
+Two simple shell scripts that can be found in `/etc/PointIR/` are used to switch the filter before and after calibration.
 Any mechanism that can be controlled via command line is suitable.
 
 The default scripts are using [ServUSB](https://github.com/zwostein/ServUSB).
